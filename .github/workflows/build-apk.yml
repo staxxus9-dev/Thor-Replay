@@ -1,5 +1,6 @@
 name: Compilar APK
-
+working-directory: ThorPlayer
+run: gradle assembleDebug
 on:
   push:
     branches: [main, master]
@@ -26,4 +27,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: ThorPlayer-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: ThorPlayer/app/build/outputs/apk/debug/app-debug.apk
