@@ -1,4 +1,5 @@
 name: Compilar APK
+
 on:
   push:
     branches: [main, master]
@@ -20,6 +21,7 @@ jobs:
           gradle-version: "8.9"
 
       - name: Compilar APK
+        working-directory: ThorPlayer
         run: gradle assembleDebug
 
       - uses: actions/upload-artifact@v4
