@@ -1,6 +1,4 @@
 name: Compilar APK
-working-directory: ThorPlayer
-run: gradle assembleDebug
 on:
   push:
     branches: [main, master]
